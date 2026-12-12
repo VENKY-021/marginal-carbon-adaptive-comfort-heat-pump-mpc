@@ -1,0 +1,1 @@
+Open-Meteo historical forecast API, https://historical-forecast-api.open-meteo.com/v1/forecast?latitude=47.88&longitude=11.70&start_date=2025-02-01&end_date=2026-04-30&hourly=temperature_2m,shortwave_radiation,direct_radiation,diffuse_radiation&timezone=GMT, CC BY 4.0, fetched 2026-12-12

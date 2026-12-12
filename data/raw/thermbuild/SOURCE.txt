@@ -1,0 +1,5 @@
+source: https://doi.org/10.24406/fordatis/445.2 (FORDatis 486.2)
+license: CC BY-SA 4.0
+downloaded: 2026-12-12
+citation: Raisch, Kersken, Male, Tischler, arXiv:2606.01994
+note: ThermBuild_model.zip (>6.6 GB) not downloaded

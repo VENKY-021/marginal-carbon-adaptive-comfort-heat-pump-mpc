@@ -1,0 +1,67 @@
+{
+ "house1": {
+  "file": "age1_Use1001_setB0_masshea_size100_SoProt0_roo3_BSE1_vent1_155_rot000_wetReal_imputed.csv",
+  "n_rows": 42528,
+  "start": "2025-02-07 10:45:00+00:00",
+  "end": "2026-04-26 10:30:00+00:00",
+  "days": 444,
+  "Tin_mean": 22.318720439643126,
+  "Tout_min": -15.6,
+  "Tout_max": 31.5,
+  "Pel_max": 2.36,
+  "Qhp_max": 7.93,
+  "E_el_kWh": 2926.4849999999997,
+  "Q_th_kWh": 12761.3
+ },
+ "house2": {
+  "file": "age1_Use1002_setB0_masshea_size100_SoProt0_roo3_BSE2_vent1_155_rot000_wetReal_imputed.csv",
+  "n_rows": 42483,
+  "start": "2025-02-07 10:45:00+00:00",
+  "end": "2026-04-25 23:15:00+00:00",
+  "days": 444,
+  "Tin_mean": 22.117151451981044,
+  "Tout_min": -15.644,
+  "Tout_max": 31.51267,
+  "Pel_max": 3.23949999999999,
+  "Qhp_max": 12.3253333333333,
+  "E_el_kWh": 5324.82448243274,
+  "Q_th_kWh": 19629.090073894895
+ },
+ "grid": {
+  "start": "2024-12-31 23:00:00+00:00",
+  "end": "2026-06-01 21:00:00+00:00",
+  "hours": 12407,
+  "missing_share": {
+   "co2": 0.0,
+   "price": 0.0,
+   "load": 0.0,
+   "resload": 0.0,
+   "solar": 0.0,
+   "wind": 0.0,
+   "fossil": 0.0,
+   "net_import": 0.0,
+   "emis": 0.0
+  },
+  "co2_mean": 388.93887321673253,
+  "co2_min": 106.3,
+  "co2_max": 752.3,
+  "price_mean": 91.5433370274845,
+  "fossil_types": [
+   "Fossil brown coal / lignite",
+   "Fossil hard coal",
+   "Fossil oil",
+   "Fossil coal-derived gas",
+   "Fossil gas"
+  ]
+ },
+ "forecast": {
+  "hours": 10896,
+  "missing": 0
+ },
+ "h25": {
+  "annual_kWh": 3500.0,
+  "peak_kW": 0.7923624247820651,
+  "mean_kW": 0.4059476243926993,
+  "dyn_year_sum": 1001249.2269490282
+ }
+}

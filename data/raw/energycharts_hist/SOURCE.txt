@@ -1,0 +1,1 @@
+Energy-Charts API, Fraunhofer ISE, https://api.energy-charts.info, CC BY 4.0, fetched 2026-12-12
